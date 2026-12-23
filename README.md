@@ -18,24 +18,24 @@ A daily music newsroom in two languages with no editors. Every chart move has to
 - **iPhone and Android apps** that read every chart through one read-only API. Save the artists you like and you get an alert when they drop a song or one of their songs starts trending.
 - **Search growth** driven by real search data, so the headlines match how readers really talk.
 
-<table><tr>
-<td width="30%"><img src="images/farsichart-com-mobile.jpg" alt="FarsiChart on a phone, in English"></td>
-<td width="70%"><img src="images/farsichart-com-fa-desktop.jpg" alt="The Persian version of the FarsiChart top artists chart"></td>
-</tr></table>
+<p align="center">
+<img src="images/farsichart-com-mobile.jpg" alt="FarsiChart on a phone, in English" width="300">
+<img src="images/farsichart-com-fa-mobile.jpg" alt="The same chart in Persian, laid out right to left" width="300">
+</p>
 
 ## The apps
 Both apps are free on the [App Store](https://apps.apple.com/app/id6824337219) and [Google Play](https://play.google.com/store/apps/details?id=com.farsichart.app). They carry the charts, the artist and song pages and search in either language. Switch the app to Persian and the whole layout flips right to left, digits included.
 
-<table><tr>
-<td width="33%"><img src="images/app-top-artists.jpg" alt="FarsiChart iPhone app, Top Artists screen"></td>
-<td width="33%"><img src="images/app-alerts.jpg" alt="FarsiChart iPhone app, saved alerts"></td>
-<td width="33%"><img src="images/app-persian.jpg" alt="FarsiChart iPhone app in Persian"></td>
-</tr></table>
+<p align="center">
+<img src="images/app-top-artists.jpg" alt="FarsiChart iPhone app, Top Artists screen" width="240">
+<img src="images/app-alerts.jpg" alt="FarsiChart iPhone app, saved alerts" width="240">
+<img src="images/app-persian.jpg" alt="FarsiChart iPhone app in Persian" width="240">
+</p>
 
 ## The story engine
 Every card is drawn from the day's numbers. This one went out when Poobon's "Dvoone" passed 25 million RadioJavan plays. The English band sits in the middle with the Persian headline and numbers around it. The App Store and Google Play badges run along the bottom.
 
-<p><img src="images/story-card.jpg" alt="A FarsiChart story card in English and Persian" width="360"></p>
+<p align="center"><img src="images/story-card.jpg" alt="A FarsiChart story card in English and Persian" width="360"></p>
 
 ## Results
 - **1M+ visitors a month** and **4.2M+ page views**
