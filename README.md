@@ -19,8 +19,8 @@ A daily music newsroom in two languages with no editors. Every chart move has to
 - **Search growth** driven by real search data, so the headlines match how readers really talk.
 
 <table><tr>
-<td width="35%"><img src="images/farsichart-com-mobile.jpg" alt="FarsiChart on a phone, in English"></td>
-<td width="65%"><img src="images/farsichart-com-fa-desktop.jpg" alt="The Persian version of the FarsiChart top artists chart"></td>
+<td width="30%"><img src="images/farsichart-com-mobile.jpg" alt="FarsiChart on a phone, in English"></td>
+<td width="70%"><img src="images/farsichart-com-fa-desktop.jpg" alt="The Persian version of the FarsiChart top artists chart"></td>
 </tr></table>
 
 ## The apps
